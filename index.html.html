@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+background-color:  #e8f5e9;
+        margin: 0;
+        padding: 20px 0; /* ताकि ऊपर-नीचे थोड़ा स्पेस रहे और स्क्रॉल हो सके */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    /* बीच का सफेद फ्रेम/बॉक्स */
+    .from-container {
+        background-color: white;
+        padding: 40px;
+        border-radius: 8px;
+        width: 600px;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    /* हेडिंग को बीच में करने के लिए */
+    .from-container h1 {
+        text-align: center;
+        margin-top: 0;
+    }
+
+    /* इनपुट फील्ड्स को बॉक्स के अंदर सही फिट रखने के लिए */
+    input[type="text"], select, textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 8px;
+    }
+
+    /* सबमिट बटन को लाल रंग का दिखाने के लिए */
+    input[type="submit"] {
+        width: 100%;
+        background-color: red;
+        color: white;
+        border: none;
+        padding: 12px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: darkred;
+    }
+</style>
+</head>
+<body>
+<div class="form-container">
+
+<h1>Student Registration From</h1>
+
+<form action="/action_page.php">
+  <label for="fname">Student name</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="lname">Mobile No</label>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+  <label for="father name ">Father Name:</label>
+  <input type="text" id="fname" name="fname"><br><br>
+ <label for="mother name ">Mother Name:</label>
+   <input type="text" id="fname" name="fname"><br><br>
+<label for="Course">Select Course:</label>
+  <select name="course" id="course" required>
+    <option value="" disabled selected>Select...</option>
+    <option value="btech_cse">B.Tech (Computer Science & Engineering)</option>
+    <option value="btech_it">B.Tech (Information Technology)</option>
+    <option value="bca">Bachelor of Computer Applications (BCA)</option>
+    <option value="mca">Master of Computer Applications (MCA)</option>
+    <option value="diploma_cse">Diploma in Computer Science & Engineering</option>
+</select>
+  <br><br>
+<label for="birth">Date Of Birth:</label>
+    <input type="date" id="birth" name="Date Of Birth"><br><br>
+<label>Gender</label><br>
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label><br><br>
+<label>Select Branch</label><br>
+<input type="checkbox" id="cse" name="branch[]" value="CSE">
+<label for="cse">CSE</label>
+<input type="checkbox" id="it" name="branch[]" value="IT">
+<label for="it">IT</label>
+<input type="checkbox" id="ece" name="branch[]" value="ECE">
+<label for="ece">ECE</label>
+<input type="checkbox" id="civil" name="branch[]" value="Civil">
+<label for="civil">Civil</label><br><br>
+<label for="student_photo">Student Photo</label><br>
+<input type="file" id="student_photo" name="student_photo" accept="image/*"><br><br>
+<label for="address">Address</label><br>
+<textarea id="address" name="address" rows="4" cols="50" required></textarea><br><br>
+  <input type="submit" value="Submit">
+</form>
+</div>
+</body>
+</html>
